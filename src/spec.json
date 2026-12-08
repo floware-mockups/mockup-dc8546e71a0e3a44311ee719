@@ -1,0 +1,301 @@
+{
+  "title": "Gestione manutenzione del verde pubblico",
+  "description": "Smistamento e monitoraggio delle richieste di cura del verde per priorità, quartiere e stato dell’intervento.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "richieste-verde",
+      "title": "Richieste di manutenzione",
+      "description": "Bacheca delle segnalazioni inventate, organizzate per fase di lavorazione.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "8"
+        },
+        {
+          "label": "Alta priorità",
+          "value": "2"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Codice richiesta",
+        "Quartiere",
+        "Area verde",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "RV-501",
+          "Lumo",
+          "Giardino delle Vele",
+          "Alta",
+          "Nuova"
+        ],
+        [
+          "RV-502",
+          "Nubi",
+          "Parco delle Lanterne",
+          "Media",
+          "Da assegnare"
+        ],
+        [
+          "RV-503",
+          "Vela",
+          "Boschetto delle Fonti",
+          "Bassa",
+          "In lavorazione"
+        ],
+        [
+          "RV-504",
+          "Lumo",
+          "Viale dei Salici",
+          "Media",
+          "Completata"
+        ],
+        [
+          "RV-505",
+          "Nubi",
+          "Orto delle Nebbie",
+          "Alta",
+          "Nuova"
+        ],
+        [
+          "RV-506",
+          "Vela",
+          "Prato dei Girasoli",
+          "Media",
+          "Da assegnare"
+        ],
+        [
+          "RV-507",
+          "Lumo",
+          "Parco delle Lanterne",
+          "Bassa",
+          "In lavorazione"
+        ],
+        [
+          "RV-508",
+          "Nubi",
+          "Giardino delle Vele",
+          "Media",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Codice richiesta",
+        "Quartiere",
+        "Area verde",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "interventi-programmati",
+      "title": "Interventi programmati",
+      "description": "Pianificazione degli interventi assegnati e delle attività concluse nei quartieri.",
+      "metrics": [
+        {
+          "label": "Interventi pianificati",
+          "value": "8"
+        },
+        {
+          "label": "Alta priorità",
+          "value": "2"
+        },
+        {
+          "label": "Da eseguire",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Codice intervento",
+        "Quartiere",
+        "Area verde",
+        "Attività",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "IV-701",
+          "Lumo",
+          "Giardino delle Vele",
+          "Potatura siepi",
+          "Alta",
+          "Da assegnare"
+        ],
+        [
+          "IV-702",
+          "Nubi",
+          "Parco delle Lanterne",
+          "Raccolta ramaglie",
+          "Media",
+          "Pianificato"
+        ],
+        [
+          "IV-703",
+          "Vela",
+          "Boschetto delle Fonti",
+          "Sfalcio prato",
+          "Bassa",
+          "In lavorazione"
+        ],
+        [
+          "IV-704",
+          "Lumo",
+          "Viale dei Salici",
+          "Controllo irrigazione",
+          "Media",
+          "Completato"
+        ],
+        [
+          "IV-705",
+          "Nubi",
+          "Orto delle Nebbie",
+          "Rimozione ramo caduto",
+          "Alta",
+          "Nuova"
+        ],
+        [
+          "IV-706",
+          "Vela",
+          "Prato dei Girasoli",
+          "Potatura alberi",
+          "Media",
+          "Pianificato"
+        ],
+        [
+          "IV-707",
+          "Lumo",
+          "Parco delle Lanterne",
+          "Pulizia aiuole",
+          "Bassa",
+          "In lavorazione"
+        ],
+        [
+          "IV-708",
+          "Nubi",
+          "Giardino delle Vele",
+          "Ripristino bordure",
+          "Media",
+          "Completato"
+        ]
+      ],
+      "form": [
+        "Codice intervento",
+        "Quartiere",
+        "Area verde",
+        "Attività",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "aree-verdi",
+      "title": "Aree verdi interessate",
+      "description": "Elenco delle aree coinvolte nelle richieste e nei lavori di manutenzione.",
+      "metrics": [
+        {
+          "label": "Aree coinvolte",
+          "value": "8"
+        },
+        {
+          "label": "Quartieri serviti",
+          "value": "3"
+        },
+        {
+          "label": "Richieste ad alta priorità",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Codice area",
+        "Quartiere",
+        "Area verde",
+        "Categoria",
+        "Interventi aperti",
+        "Priorità prevalente"
+      ],
+      "rows": [
+        [
+          "AV-801",
+          "Lumo",
+          "Giardino delle Vele",
+          "Giardino",
+          "2",
+          "Alta"
+        ],
+        [
+          "AV-802",
+          "Nubi",
+          "Parco delle Lanterne",
+          "Parco",
+          "2",
+          "Media"
+        ],
+        [
+          "AV-803",
+          "Vela",
+          "Boschetto delle Fonti",
+          "Boschetto",
+          "1",
+          "Bassa"
+        ],
+        [
+          "AV-804",
+          "Lumo",
+          "Viale dei Salici",
+          "Viale alberato",
+          "1",
+          "Media"
+        ],
+        [
+          "AV-805",
+          "Nubi",
+          "Orto delle Nebbie",
+          "Orto urbano",
+          "2",
+          "Alta"
+        ],
+        [
+          "AV-806",
+          "Vela",
+          "Prato dei Girasoli",
+          "Prato pubblico",
+          "1",
+          "Media"
+        ],
+        [
+          "AV-807",
+          "Lumo",
+          "Parco delle Lanterne",
+          "Parco",
+          "1",
+          "Bassa"
+        ],
+        [
+          "AV-808",
+          "Nubi",
+          "Giardino delle Vele",
+          "Giardino",
+          "1",
+          "Media"
+        ]
+      ],
+      "form": [
+        "Codice area",
+        "Quartiere",
+        "Area verde",
+        "Categoria",
+        "Interventi aperti",
+        "Priorità prevalente"
+      ]
+    }
+  ],
+  "layout": "bacheca"
+}
